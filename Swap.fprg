@@ -1,0 +1,24 @@
+<?xml version="1.0"?>
+<flowgorithm fileversion="4.2">
+    <attributes>
+        <attribute name="name" value="Swap"/>
+        <attribute name="authors" value="hp"/>
+        <attribute name="about" value=""/>
+        <attribute name="saved" value="2026-12-01 09:59:17 TK"/>
+        <attribute name="created" value="aHA7REVTS1RPUC1UTjcxQTNWOzIwMjYtMTItMDE7MDk6NDc6MzMgVEs7MjU1Mw=="/>
+        <attribute name="edited" value="aHA7REVTS1RPUC1UTjcxQTNWOzIwMjYtMTItMDE7MDk6NTk6MTcgVEs7MTsyNjY2"/>
+    </attributes>
+    <function name="Main" type="None" variable="">
+        <parameters/>
+        <body>
+            <declare name="narx, foiz, chegirma, yakuniy" type="Real" array="False" size=""/>
+            <output expression="&quot;narxni kiriting&quot;" newline="True"/>
+            <input variable="narx"/>
+            <output expression="&quot;Foizni kiriting&quot;" newline="True"/>
+            <input variable="foiz"/>
+            <assign variable="chegirma" expression="(narx*foiz)/100"/>
+            <assign variable="yakuniy" expression="narx-chegirma"/>
+            <output expression="&quot;Jami to'lov:&quot; &amp; yakuniy" newline="True"/>
+        </body>
+    </function>
+</flowgorithm>
